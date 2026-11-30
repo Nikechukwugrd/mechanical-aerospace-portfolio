@@ -1,3 +1,5 @@
-# Global 8000 educational CAD model
+# Bombardier Global 8000 | AERO 520 CAD
 
-[Download the complete SolidWorks package](https://github.com/Nikechukwugrd/mechanical-aerospace-portfolio/releases/tag/global-8000-cad). Extract the files together and open `The Bombardier Global 8000 Complete Assembly.SLDASM` in SolidWorks.
+I modelled the fuselage, cockpit, wings, stabilizers and engine components in SolidWorks for my McGill AERO 520 aircraft design project. The assembly includes separate flap and aileron configurations, nacelles, spinners and fan blades.
+
+[Download the complete CAD package](https://nikechukwugrd.github.io/mechanical-aerospace-portfolio/global-8000/AERO-520-SolidWorks.zip). Extract all 43 files into one folder and open **Complete Assembly.SLDASM** in SolidWorks.

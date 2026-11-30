@@ -8,13 +8,11 @@ Selected projects in mechanical design, aerospace CAD, and engineering analysis.
 
 I developed the aircraft CAD for a four-person business jet design team and performed the weight and balance, performance, and stability and control analyses. [Explore the course project](https://nikechukwugrd.github.io/mechanical-aerospace-portfolio/#aero-520).
 
-## Bombardier Global 8000 CAD reference
+## Bombardier Global 8000 SolidWorks assembly
 
-![SolidWorks render of the Global 8000 model](global-8000/aircraft.png)
+I modelled the fuselage, cockpit, wings, stabilizers and engine components in SolidWorks for my McGill AERO 520 aircraft design project. The assembly includes separate flap and aileron configurations, nacelles, spinners and fan blades.
 
-Reference assembly from [ChinedumE7’s Global 8000 model](https://github.com/ChinedumE7/Bombardier-Global-8000-model). The SolidWorks model includes a lofted fuselage, wing and control-surface variants, the empennage, and GE Passport-inspired nacelle and fan geometry. The project documentation describes a fan-rotation motion study for visualization.
-
-[Download the complete SolidWorks package](https://github.com/Nikechukwugrd/mechanical-aerospace-portfolio/releases/tag/global-8000-cad), extract the files together, and open the top-level assembly in SolidWorks. This is an educational representation. The supplied CAD archive includes a [CC0 license](global-8000/LICENSE).
+[Browse the CAD files](https://github.com/Nikechukwugrd/mechanical-aerospace-portfolio/tree/main/global-8000) or [download the assembly](https://nikechukwugrd.github.io/mechanical-aerospace-portfolio/global-8000/AERO-520-SolidWorks.zip). Extract all 43 files into one folder and open **Complete Assembly.SLDASM** in SolidWorks.
 
 ## Electric-propulsion UAV and cave-mapping hardware
 
